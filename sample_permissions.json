@@ -1,0 +1,12 @@
+{
+  "subject": "Finance Assistant Agent",
+  "permissions": [
+    "files.read",
+    "email.read",
+    "email.send",
+    "payments.execute",
+    "calendar.read",
+    "provider.custom_scope",
+    "payments.execute"
+  ]
+}
